@@ -1,0 +1,158 @@
+{
+  "project_name": "Vidya Printers ERP - Redesign",
+  "design_philosophy": {
+    "identity": "E1: The Anti-AI Designer",
+    "core_principles": [
+      "Fusion over Imitation: Mix Luxury Fashion + High-Tech SaaS.",
+      "Emotion First: The app should feel 'Expensive', 'Confident', and 'Fluid'.",
+      "Content is King: Data is beautiful. Typography is art.",
+      "Negative Space: generous padding (p-6, p-8) to let the premium colors breathe."
+    ],
+    "anti_patterns": [
+      "No plain blue (#1173d4).",
+      "No flat, solid grey backgrounds.",
+      "No 'Bootstrap' grid layouts.",
+      "No generic 20px padding."
+    ]
+  },
+  "theme": {
+    "mode": "dark_preferred",
+    "strategy": "The 'Jewel & Luxury' Archetype. Deep, rich backgrounds with glowing accents.",
+    "colors": {
+      "palette": {
+        "primary": {
+          "DEFAULT": "#6D28D9",
+          "foreground": "#FFFFFF",
+          "gradient_start": "#7C3AED",
+          "gradient_end": "#4F46E5"
+        },
+        "secondary": {
+          "DEFAULT": "#1E1B4B",
+          "foreground": "#E0E7FF"
+        },
+        "accent": {
+          "DEFAULT": "#F59E0B",
+          "foreground": "#000000",
+          "glow": "rgba(245, 158, 11, 0.5)"
+        },
+        "background": {
+          "dark": "#0A0A0B",
+          "light": "#F8FAFC",
+          "glass_dark": "rgba(10, 10, 11, 0.7)",
+          "glass_light": "rgba(255, 255, 255, 0.8)"
+        },
+        "surface": {
+          "dark": "#18181B",
+          "light": "#FFFFFF",
+          "glass_border_dark": "rgba(255, 255, 255, 0.08)",
+          "glass_border_light": "rgba(0, 0, 0, 0.05)"
+        },
+        "status": {
+          "success": "#10B981",
+          "warning": "#F59E0B",
+          "danger": "#EF4444",
+          "info": "#3B82F6"
+        }
+      },
+      "gradients": {
+        "hero": "bg-gradient-to-br from-violet-900 via-indigo-900 to-black",
+        "card_border": "bg-gradient-to-r from-violet-500 via-fuchsia-500 to-amber-500",
+        "text_gold": "bg-clip-text text-transparent bg-gradient-to-r from-amber-200 to-amber-500",
+        "chat_sent": "bg-gradient-to-br from-violet-600 to-indigo-600"
+      }
+    },
+    "typography": {
+      "headings": {
+        "family": "Plus Jakarta Sans, sans-serif",
+        "weights": [600, 700, 800],
+        "tracking": "tracking-tight"
+      },
+      "body": {
+        "family": "Inter, sans-serif",
+        "weights": [400, 500],
+        "tracking": "tracking-normal"
+      }
+    }
+  },
+  "layout_strategy": {
+    "spacing": {
+      "base": "p-6",
+      "generous": "p-8 md:p-12",
+      "container_padding": "p-4 md:p-8"
+    },
+    "grid_system": {
+      "dashboard": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6",
+      "bento_hero": "grid grid-cols-1 md:grid-cols-12 gap-6"
+    },
+    "navigation": {
+      "desktop": "Persistent Sidebar (Glassmorphic, Left)",
+      "mobile": "Floating Bottom Bar (Glassmorphic, Bottom, Hidden on Chat)"
+    }
+  },
+  "components": {
+    "instructions": [
+      "Use Shadcn UI components as base but HEAVILY customize styling.",
+      "Remove all default 'border-border' and replace with custom glass borders.",
+      "Add 'backdrop-blur-xl' to all floating elements.",
+      "Use 'sonner' for toasts.",
+      "Interactive elements must have 'data-testid'."
+    ],
+    "specifics": {
+      "card": {
+        "style": "glass",
+        "classes": "bg-black/40 backdrop-blur-xl border border-white/10 shadow-2xl rounded-2xl",
+        "hover": "hover:border-violet-500/50 transition-colors duration-300"
+      },
+      "button": {
+        "primary": "bg-gradient-to-r from-violet-600 to-indigo-600 text-white shadow-[0_0_20px_rgba(124,58,237,0.3)] hover:shadow-[0_0_30px_rgba(124,58,237,0.5)] transition-all",
+        "outline": "border border-white/20 bg-white/5 hover:bg-white/10 text-white"
+      },
+      "input": {
+        "style": "glass",
+        "classes": "bg-white/5 border-white/10 text-white placeholder:text-gray-500 focus:border-violet-500 focus:ring-1 focus:ring-violet-500"
+      },
+      "chat_bubble": {
+        "sent": "bg-gradient-to-br from-violet-600 to-indigo-600 text-white rounded-2xl rounded-tr-sm shadow-md",
+        "received": "bg-white/10 backdrop-blur-md text-gray-100 rounded-2xl rounded-tl-sm border border-white/5"
+      }
+    }
+  },
+  "assets": {
+    "images": [
+      {
+        "category": "background",
+        "url": "https://images.unsplash.com/photo-1754344457472-65bbb924d5e4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODR8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMGZsdWlkJTIwZ3JhZGllbnQlMjB2aW9sZXQlMjBnb2xkJTIwYmFja2dyb3VuZHxlbnwwfHx8fDE3NzM5MTM5MjN8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Abstract Swirl Purple Gold - Use for Login/Hero Background"
+      },
+      {
+        "category": "hero",
+        "url": "https://images.unsplash.com/photo-1706512199237-06867557fb85?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODR8MHwxfHNlYXJjaHwzfHxhYnN0cmFjdCUyMGZsdWlkJTIwZ3JhZGllbnQlMjB2aW9sZXQlMjBnb2xkJTIwYmFja2dyb3VuZHxlbnwwfHx8fDE3NzM5MTM5MjN8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Fluid Gradient - Use for Card Backgrounds/Accents"
+      },
+      {
+        "category": "dashboard_widget",
+        "url": "https://images.unsplash.com/photo-1673201159941-68fcdbbb4fa1?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTV8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBwcmludGluZyUyMHByZXNzJTIwbWFjaGluZSUyMGhpZ2glMjB0ZWNoJTIwaW50ZXJpb3J8ZW58MHx8fHwxNzczOTEzOTIzfDA&ixlib=rb-4.1.0&q=85",
+        "description": "Modern Printing Press - Use for 'Production Status' widget"
+      }
+    ],
+    "icons": {
+      "library": "lucide-react",
+      "style": "Stroke width 1.5px for elegance"
+    }
+  },
+  "motion_guidelines": {
+    "transitions": "transition-all duration-300 ease-out",
+    "hover_effects": "scale-[1.02]",
+    "entrance": "animate-in fade-in slide-in-from-bottom-4 duration-500"
+  },
+  "instructions_to_main_agent": "1. INSTALL DEPENDENCIES: yarn add framer-motion clsx tailwind-merge lucide-react sonner. \n2. CONFIGURE TAILWIND: Update tailwind.config.js with the colors defined in 'theme.colors'. \n3. GLOBAL CSS: Reset CSS in index.css to use the dark theme variables by default. \n4. BUILD LAYOUT: Create a MainLayout with Sidebar (Desktop) and BottomNav (Mobile). \n5. IMPLEMENT PAGES: Rewrite Dashboard, OrderHub, CustomerHub using the new Glassmorphic components. \n6. CHAT UI: Build the OrderHub chat to look exactly like Telegram 2026 (Bubble styling defined above). \n7. MICRO-INTERACTIONS: Add hover states to every card and button.",
+  "universal_guidelines": [
+    "Do not use gradients for dark colors.",
+    "Avoid generic centered layouts.",
+    "Use glass-morphism effects with backdrop filters (12-24px blur).",
+    "Every interaction needs micro-animations.",
+    "Use 2-3x more spacing than feels comfortable.",
+    "Subtle grain textures, noise overlays, custom cursors.",
+    "Missing categories = use placeholder text (FORBIDDEN)."
+  ]
+}
